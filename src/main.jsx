@@ -1,7 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import './App.css'
 import {
   createBrowserRouter,
   RouterProvider,
@@ -85,26 +84,35 @@ const router = createBrowserRouter([
         path:'myreview',
         element:<MyReviews></MyReviews>
       },
-      
-      //agent
-       {
-              path:'agentProfile',
-              element:<AgentProfile></AgentProfile>
-            },
-            {
-              path:'addProperties',
-              element:<AddProperty></AddProperty>
-            },{
-              path:'myAddedProperties',
-              element:<MyAddedProperties></MyAddedProperties>
-            },{
-              path:'mySoldProperties',
-              element:<MySoldProperties></MySoldProperties>
-            },{
-              path:'requestedProperties',
-              element:<OfferedProperties></OfferedProperties>
-            }
-     
+      //agent item
+      {
+        path:'agentProfile',
+        element:<AgentProfile></AgentProfile>
+      },
+      {
+        path:'addProperties',
+        element:<AddProperty></AddProperty>
+      },{
+        path:'myAddedProperties',
+        element:<MyAddedProperties></MyAddedProperties>
+      },{
+        path:'mySoldProperties',
+        element:<MySoldProperties></MySoldProperties>
+      },{
+        path:'requestedProperties',
+        element:<OfferedProperties></OfferedProperties>
+      }
+      //admin Item
+      ,{
+        path:'manageProperties',
+        element:<ManageProperties></ManageProperties>
+      },{
+        path:'manageUsers',
+        element:<ManageUsers></ManageUsers>
+      },{
+        path:'manageReviews',
+        element:<ManageReviews></ManageReviews>
+      }
     ]
   },{
     
