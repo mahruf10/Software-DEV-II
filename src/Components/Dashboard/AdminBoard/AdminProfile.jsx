@@ -8,11 +8,10 @@ import { AuthContext } from '../../Authentication/AuthProvider';
 const AdminProfile = () => {
   const { user } = useContext(AuthContext);
   const axiosSecure = useAxiosSecure();
-  const api = import.meta.env.VITE_API_URL;
   const { data: properties = [] } = useQuery({
     queryKey: ['admin-properties'],
     queryFn: async () => {
-      const res = await axiosSecure.get(`${api}/property`);
+      const res = await axiosSecure.get(`/property`);
       return res.data;
     }
   });

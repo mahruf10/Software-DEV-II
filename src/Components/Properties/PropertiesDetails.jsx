@@ -32,13 +32,13 @@ const PropertiesDetails = () => {
         <div className='px-4 py-8 max-w-5xl mx-auto'>
             <Toaster />
             <div className="card lg:card-side bg-base-100 shadow-md border border-base-200">
-                <figure className='w-full lg:w-1/2 max-h-72 lg:max-h-full'>
-                    <img
-                        className='w-full h-full object-cover'
-                        src={data.image}
-                        alt={data.title}
-                    />
-                </figure>
+                               <figure className='w-full lg:w-1/2 h-72 sm:h-96 lg:h-[420px] shrink-0 overflow-hidden !rounded-xl bg-base-200'>
+    <img
+        className='w-full h-full object-cover object-center'
+        src={data.image}
+        alt={data.title}
+    />
+</figure>
                 <div className="card-body gap-4">
                     <h2 className="card-title text-xl sm:text-2xl">{data.title}</h2>
 

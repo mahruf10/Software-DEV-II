@@ -67,7 +67,12 @@ const router = createBrowserRouter([
         path:'makeanoffer/:id',
         element:<MakeanOffer></MakeanOffer>,
         loader:({params})=>fetch(`${import.meta.env.VITE_API_URL}/wishlist/${params.id}`)
-      }
+      },
+       {
+        path:'payment/:id',
+        element:<Payment></Payment>,
+        loader:({params})=>fetch(`${import.meta.env.VITE_API_URL}/wishlist/${params.id}`)
+      },
     ]
   },{
     path:'/dashboard',
