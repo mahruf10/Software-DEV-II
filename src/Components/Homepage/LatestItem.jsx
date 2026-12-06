@@ -20,26 +20,39 @@ const LatestItem = () => {
   return (
     <div className='grid grid-cols-1 sm:grid-cols-2 gap-6 w-full max-w-5xl mx-auto px-4 py-8'>
       {latestFour.map(item =>
-        <div key={item._id} className="card bg-base-100 image-full w-full shadow-sm">
-          <figure>
-            <img src={item.image} alt={item.location} className="w-full h-full object-cover" />
-          </figure>
-          <div className="card-body">
-            <h2 className="card-title mt-5 text-lg sm:text-xl">{item.location}</h2>
-            <p className='absolute top-3 right-3 badge badge-outline text-xs sm:text-sm'>
-              ${item.priceRange.min}-{item.priceRange.max}
-            </p>
-            <p className='absolute bottom-3 left-3 badge badge-outline text-xs sm:text-sm'>
-              {item.agentName}
-            </p>
-            <div className="absolute bottom-3 right-2 card-actions">
-              <Link to={`/details/${item._id}`}>
-                <button className="btn btn-secondary btn-sm sm:btn-md">Details</button>
-              </Link>
-            </div>
-          </div>
-        </div>
-      )}
+  <div
+    key={item._id}
+    className="card image-full bg-base-100 w-full h-64 sm:h-72 lg:h-80 shadow-md overflow-hidden"
+  >
+    <figure className="w-full h-full">
+      <img
+        src={item.image}
+        alt={item.location}
+        className="w-full h-full object-cover object-center"
+      />
+    </figure>
+
+    <div className="card-body justify-between p-4 sm:p-5">
+     
+      <div className="flex items-start justify-between gap-2">
+        <h2 className="card-title text-lg sm:text-xl line-clamp-2">{item.location}</h2>
+        <span className="badge badge-outline text-xs sm:text-sm shrink-0">
+          ${item.priceRange.min}-{item.priceRange.max}
+        </span>
+      </div>
+
+
+      <div className="flex items-center justify-between gap-2">
+        <span className="badge badge-outline text-xs sm:text-sm truncate max-w-[55%]">
+          {item.agentName}
+        </span>
+        <Link to={`/details/${item._id}`} className="btn btn-secondary btn-sm sm:btn-md">
+          Details
+        </Link>
+      </div>
+    </div>
+  </div>
+)}
     </div>
   );
 };
