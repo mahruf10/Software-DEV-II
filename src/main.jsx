@@ -36,6 +36,7 @@ import SecretRoute from './Components/Secret/SecretRoute.jsx';
 import Payment from './Components/Payment/Payment.jsx';
 import ManageReviews from './Components/Dashboard/AdminBoard/ManageReviews.jsx';
 import AgentProfile from './Components/Dashboard/AgentBoard/AgentProfile.jsx';
+import DashboardHome from './Components/Dashboard/DashboardHome.jsx';
 const router = createBrowserRouter([
   {
     path: "/",
