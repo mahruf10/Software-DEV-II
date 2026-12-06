@@ -37,6 +37,7 @@ import Payment from './Components/Payment/Payment.jsx';
 import ManageReviews from './Components/Dashboard/AdminBoard/ManageReviews.jsx';
 import AgentProfile from './Components/Dashboard/AgentBoard/AgentProfile.jsx';
 import DashboardHome from './Components/Dashboard/DashboardHome.jsx';
+import AdminProfile from './Components/Dashboard/AdminBoard/AdminProfile.jsx';
 const router = createBrowserRouter([
   {
     path: "/",
@@ -105,7 +106,12 @@ const router = createBrowserRouter([
         element:<OfferedProperties></OfferedProperties>
       }
       //admin Item
-      ,{
+      ,
+      {
+       path:'adminProfile',
+       element:<AdminProfile></AdminProfile>
+      },
+      {
         path:'manageProperties',
         element:<ManageProperties></ManageProperties>
       },{

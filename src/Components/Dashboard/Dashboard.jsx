@@ -59,7 +59,7 @@ const Dashboard = () => {
                 </>}
 
                 {isAdmin && <>
-                    <NavLink onClick={close} className={navClass} to='/dashboard/addminProfile'><ImProfile /> MY PROFILE</NavLink>
+                    <NavLink onClick={close} className={navClass} to='/dashboard/adminProfile'><ImProfile /> MY PROFILE</NavLink>
                     <NavLink onClick={close} className={navClass} to='/dashboard/manageProperties'>MANAGE PROPERTIES</NavLink>
                     <NavLink onClick={close} className={navClass} to='/dashboard/manageUsers'><HiOutlineUsers /> MANAGE USERS</NavLink>
                     <NavLink onClick={close} className={navClass} to='/dashboard/manageReviews'>MANAGE REVIEWS</NavLink>
