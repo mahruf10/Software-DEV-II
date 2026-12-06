@@ -28,26 +28,19 @@ const PropertiesDetails = () => {
         }
     };
 
-   return (
-    <div className='px-4 py-8 max-w-5xl mx-auto'>
-        <Toaster />
-        <div className="card lg:card-side bg-base-100 shadow-lg border border-base-200 p-4 gap-4 lg:gap-6">
-
-            
-            <figure className='relative w-full lg:w-1/2 h-72 sm:h-96 lg:h-[420px] shrink-0 overflow-hidden !rounded-xl bg-base-200'>
-               
-                <img
-                    className='absolute inset-0 w-full h-full object-cover '
-                    src={data.image}
-                    alt=""
-                    aria-hidden="true"
-                />
-              
-            </figure>
-
-          
-            <div className="card-body p-2 lg:py-6 lg:pr-4 justify-center gap-4">
-                <h2 className="card-title text-2xl sm:text-3xl">{data.title}</h2>
+    return (
+        <div className='px-4 py-8 max-w-5xl mx-auto'>
+            <Toaster />
+            <div className="card lg:card-side bg-base-100 shadow-md border border-base-200">
+                <figure className='w-full lg:w-1/2 max-h-72 lg:max-h-full'>
+                    <img
+                        className='w-full h-full object-cover'
+                        src={data.image}
+                        alt={data.title}
+                    />
+                </figure>
+                <div className="card-body gap-4">
+                    <h2 className="card-title text-xl sm:text-2xl">{data.title}</h2>
 
                 <div className='flex items-center gap-3'>
                     <img className='w-10 h-10 rounded-full object-cover' src={data.agentImg} alt={data.agentName} />

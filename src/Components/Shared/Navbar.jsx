@@ -17,6 +17,7 @@ const Navbar = () => {
         
        <NavLink to={'/allProperties'}> <summary>All Properties</summary> </NavLink>   
       </li>
+    {user && <li> <NavLink to={'/dashboard'}>Dashoard</NavLink></li>}  
 {
   user ? <li onClick={handleLogout}><a>Logout</a></li> :<li> <NavLink to={'/login'}>Login</NavLink></li>  
 }

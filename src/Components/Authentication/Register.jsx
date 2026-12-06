@@ -4,14 +4,14 @@ import useAxiosPublic from "../Hooks/useAxiosPublic";
 import { AuthContext } from "./AuthProvider";
 import Swal from "sweetalert2";
 import toast, { Toaster } from "react-hot-toast";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 const img_hosting_key=import.meta.env.VITE_IMG_UPLOAD_API
 const img_hosting_api=`https://api.imgbb.com/1/upload?key=${img_hosting_key}`
 const  Register=()=>{
     const axiosPublic=useAxiosPublic()
     const{signUp,updateUserProfile}=useContext(AuthContext)
     
-    
+    const navigate = useNavigate();
   const {
     register,
     handleSubmit,
@@ -23,7 +23,7 @@ const  Register=()=>{
 
   const onSubmit = async(data) => {
 
-   let imgUrl = "";
+     let imgUrl = "";
 
 if (data.image && data.image.length > 0) {
   const imgFile = { image: data.image[0] };
@@ -42,7 +42,7 @@ if (data.image && data.image.length > 0) {
    
     const userInfo={
         userName:data.name,
-        image:imgUrl,
+        userImage:imgUrl,
         userEmail:data.email,
         role:'user',
         terms:data.terms
@@ -56,6 +56,7 @@ if (data.image && data.image.length > 0) {
   draggable: true
 })
     }
+   navigate('/login')
     })
     .catch(error=>{
     
