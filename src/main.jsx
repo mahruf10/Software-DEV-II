@@ -71,6 +71,7 @@ const router = createBrowserRouter([
     path:'/dashboard',
     element:<SecretRoute><Dashboard></Dashboard></SecretRoute>,
     children:[
+      { index: true, element: <DashboardHome /> },
       {
         path:'myprofile',
         element:<MyProfile></MyProfile>
