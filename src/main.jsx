@@ -117,10 +117,11 @@ const router = createBrowserRouter([
       },{
         path:'manageUsers',
         element:<ManageUsers></ManageUsers>
-      },{
-        path:'manageReviews',
-        element:<ManageReviews></ManageReviews>
-      }
+      },
+      // {
+      //   path:'manageReviews',
+      //   element:<ManageReviews></ManageReviews>
+      // }
     ]
   },{
     
